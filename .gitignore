@@ -1,0 +1,4 @@
+testing_local/
+.venv/
+.DS_Store
+__pycache__/
